@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="skinD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD3B8"/>
+      <stop offset="100%" stop-color="#E2A67B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bgD)" stroke="#10B981" stroke-width="3"/>
+  <!-- Torso -->
+  <path d="M22 110 C22 88 40 76 60 76 C80 76 98 88 98 110 Z" fill="#1E293B"/>
+  <path d="M40 76 H80 L76 110 H44 Z" fill="#334155"/>
+  <!-- Head & Neck -->
+  <rect x="52" y="68" width="16" height="14" fill="#E2A67B"/>
+  <ellipse cx="60" cy="52" rx="21" ry="25" fill="url(#skinD)"/>
+  <!-- Modern clean styled hair -->
+  <path d="M38 46 C38 30 46 24 60 24 C74 24 82 30 82 46 C76 34 68 30 60 30 C50 30 44 34 38 46 Z" fill="#0F172A"/>
+  <!-- Modern glasses -->
+  <rect x="44" y="44" width="13" height="9" rx="3" stroke="#94A3B8" stroke-width="2" fill="none"/>
+  <rect x="63" y="44" width="13" height="9" rx="3" stroke="#94A3B8" stroke-width="2" fill="none"/>
+  <line x1="57" y1="48" x2="63" y2="48" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="50" cy="48" r="2" fill="#0F172A"/>
+  <circle cx="70" cy="48" r="2" fill="#0F172A"/>
+  <!-- Verified Badge -->
+  <circle cx="94" cy="94" r="14" fill="#B6F23A"/>
+  <path d="M90 94 L93 97 L99 91" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

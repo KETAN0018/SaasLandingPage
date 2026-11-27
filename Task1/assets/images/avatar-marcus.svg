@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="skinM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B193"/>
+      <stop offset="100%" stop-color="#C68A6B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bgM)" stroke="#B6F23A" stroke-width="3"/>
+  <!-- Torso with athletic tank top -->
+  <path d="M22 110 C22 88 40 76 60 76 C80 76 98 88 98 110 Z" fill="#151D27"/>
+  <path d="M42 76 L48 110 H72 L78 76 C72 82 48 82 42 76 Z" fill="#B6F23A"/>
+  <!-- Head & Neck -->
+  <path d="M52 68 H68 V80 H52 Z" fill="#C68A6B"/>
+  <ellipse cx="60" cy="52" rx="22" ry="26" fill="url(#skinM)"/>
+  <!-- Short fade hair -->
+  <path d="M38 48 C38 32 44 26 60 26 C76 26 82 32 82 48 C78 36 68 32 60 32 C52 32 42 36 38 48 Z" fill="#1A1F2C"/>
+  <!-- Beard & Jawline -->
+  <path d="M44 54 C46 72 74 72 76 54 C72 66 48 66 44 54 Z" fill="#2D3748" opacity="0.6"/>
+  <!-- Eyes & Eyebrows -->
+  <rect x="47" y="44" width="7" height="2" rx="1" fill="#1A1F2C"/>
+  <rect x="66" y="44" width="7" height="2" rx="1" fill="#1A1F2C"/>
+  <circle cx="50" cy="49" r="2.5" fill="#1A1F2C"/>
+  <circle cx="70" cy="49" r="2.5" fill="#1A1F2C"/>
+  <!-- Verified Badge -->
+  <circle cx="94" cy="94" r="14" fill="#B6F23A"/>
+  <path d="M90 94 L93 97 L99 91" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

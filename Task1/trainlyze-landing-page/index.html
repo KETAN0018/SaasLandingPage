@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trainlyze — Train. Track. Transform. | Modern Fitness &amp; Workout SaaS</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Trainlyze is a modern fitness and workout tracking platform designed to help you train smarter, track progressive overload, analyze recovery, and transform your fitness journey.">
+  <meta name="keywords" content="fitness tracker, workout tracker, gym analytics, progressive overload, bodybuilding app, SaaS fitness, workout plans, calorie tracker, fitness dashboard">
+  <meta name="author" content="Trainlyze Inc.">
+  <meta name="theme-color" content="#0B0F14">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trainlyze.com/">
+  <meta property="og:title" content="Trainlyze — Train. Track. Transform.">
+  <meta property="og:description" content="Build your stronger self. Train smarter, track your progress, and transform your fitness journey with one powerful platform.">
+  <meta property="og:image" content="assets/images/logo.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trainlyze — Train. Track. Transform.">
+  <meta name="twitter:description" content="Build your stronger self. Train smarter, track your progress, and transform your fitness journey.">
+  <meta name="twitter:image" content="assets/images/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Accessible Skip to Content Link -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Background Decorative Ambient Gradients -->
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-middle" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom" aria-hidden="true"></div>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <!-- ========================================================================= -->
+  <!-- 3. STICKY NAVIGATION BAR                                                  -->
+  <!-- ========================================================================= -->
+  <header class="navbar-wrapper" id="navbar">
+    <div class="container navbar-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Trainlyze Homepage">
+        <div class="logo-mark">
+          <img src="assets/images/logo.svg" alt="Trainlyze Logo Icon" width="38" height="38" class="logo-img">
+        </div>
+        <span class="brand-name">TRAIN<span class="lime-text">LYZE</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#showcase" class="nav-link">Dashboard</a></li>
+          <li><a href="#workouts" class="nav-link">Workouts</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Desktop Auth & CTA Buttons -->
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-login" id="open-login-btn">
+          <i class="fa-regular fa-user" aria-hidden="true"></i>
+          <span>Log In</span>
+        </button>
+        <a href="#pricing" class="btn btn-primary btn-cta">
+          <span>Get Started</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button type="button" class="hamburger-btn" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="hamburger-bar bar-1"></span>
+        <span class="hamburger-bar bar-2"></span>
+        <span class="hamburger-bar bar-3"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="drawer-header">
+        <a href="#hero" class="brand-logo mobile-logo" aria-label="Trainlyze Homepage">
+          <div class="logo-mark">
+            <img src="assets/images/logo.svg" alt="Trainlyze Logo Icon" width="32" height="32">
+          </div>
+          <span class="brand-name">TRAIN<span class="lime-text">LYZE</span></span>
+        </a>
+        <button type="button" class="drawer-close-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-links">
+          <li><a href="#hero" class="mobile-nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#features" class="mobile-nav-link"><i class="fa-solid fa-bolt"></i> Features</a></li>
+          <li><a href="#showcase" class="mobile-nav-link"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+          <li><a href="#workouts" class="mobile-nav-link"><i class="fa-solid fa-dumbbell"></i> Workouts</a></li>
+          <li><a href="#pricing" class="mobile-nav-link"><i class="fa-solid fa-tags"></i> Pricing</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link"><i class="fa-solid fa-star"></i> Reviews</a></li>
+          <li><a href="#faq" class="mobile-nav-link"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-outline btn-full btn-mobile-login" id="mobile-login-btn">
+          <i class="fa-regular fa-user" aria-hidden="true"></i> Log In
+        </button>
+        <a href="#pricing" class="btn btn-primary btn-full mobile-cta-btn">
+          Get Started Free <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <p class="drawer-tagline">TRAIN. TRACK. TRANSFORM.</p>
+      </div>
+    </div>
+    <div class="mobile-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT CONTAINER                                                    -->
+  <!-- ========================================================================= -->
+  <main id="main-content">
+
+    <!-- ======================================================================= -->
+    <!-- 4. HERO SECTION                                                         -->
+    <!-- ======================================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        
+        <!-- Hero Left: Content -->
+        <div class="hero-content reveal-on-scroll">
+          <div class="hero-pill-badge">
+            <span class="pulsing-dot" aria-hidden="true"></span>
+            <span class="pill-text">NEXT-GEN FITNESS INTELLIGENCE &bull; v2.4 LIVE</span>
+          </div>
+
+          <h1 class="hero-title">
+            BUILD YOUR <br>
+            <span class="gradient-text">STRONGER SELF.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Train smarter, track your progress, and transform your fitness journey with one powerful platform designed to keep you moving forward.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#pricing" class="btn btn-primary btn-lg hero-btn-start">
+              <span>Start Your Journey</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#features" class="btn btn-secondary btn-lg hero-btn-explore">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+              <span>Explore Features</span>
+            </a>
+          </div>
+
+          <!-- Hero Trust Badges -->
+          <div class="hero-trust-bar">
+            <!-- Trust Item 1: Members -->
+            <div class="trust-item">
+              <div class="avatar-stack" aria-hidden="true">
+                <img src="assets/images/avatar-user1.svg" alt="" class="stack-avatar" width="34" height="34">
+                <img src="assets/images/avatar-user2.svg" alt="" class="stack-avatar" width="34" height="34">
+                <img src="assets/images/avatar-user3.svg" alt="" class="stack-avatar" width="34" height="34">
+              </div>
+              <div class="trust-info">
+                <span class="trust-number counter" data-target="10000">10,000</span><span class="trust-plus">+</span>
+                <span class="trust-label">Active Members</span>
+              </div>
+            </div>
+
+            <div class="trust-divider" aria-hidden="true"></div>
+
+            <!-- Trust Item 2: Workouts -->
+            <div class="trust-item">
+              <div class="trust-icon-box" aria-hidden="true">
+                <i class="fa-solid fa-dumbbell text-lime"></i>
+              </div>
+              <div class="trust-info">
+                <span class="trust-number counter" data-target="500">500</span><span class="trust-plus">+</span>
+                <span class="trust-label">Workouts</span>
+              </div>
+            </div>
+
+            <div class="trust-divider" aria-hidden="true"></div>
+
+            <!-- Trust Item 3: Rating -->
+            <div class="trust-item">
+              <div class="rating-stars" aria-label="Rated 4.9 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <div class="trust-info">
+                <span class="trust-number">4.9/5</span>
+                <span class="trust-label">User Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Athlete Visual & Floating Stat Cards -->
+        <div class="hero-visual reveal-on-scroll">
+          <div class="visual-glow-ring" aria-hidden="true"></div>
+
+          <!-- Main Athlete Image Frame -->
+          <div class="athlete-card-frame">
+            <img 
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" 
+              alt="Elite fitness athlete training with weights in modern gym" 
+              class="athlete-img"
+              width="600"
+              height="750"
+              onerror="this.onerror=null; this.src='assets/images/hero-athlete.svg';"
+            >
+            <div class="athlete-img-overlay"></div>
+          </div>
+
+          <!-- Floating Card 1: Weekly Activity -->
+          <div class="floating-card float-weekly-activity" aria-label="Weekly Activity Stat Card">
+            <div class="float-card-header">
+              <span class="float-card-title">Weekly Activity</span>
+              <span class="badge-growth"><i class="fa-solid fa-arrow-trend-up"></i> +18%</span>
+            </div>
+            <div class="mini-bar-chart" aria-hidden="true">
+              <div class="bar-col"><span class="bar-fill" style="height: 45%;"></span><span class="bar-day">M</span></div>
+              <div class="bar-col"><span class="bar-fill" style="height: 70%;"></span><span class="bar-day">T</span></div>
+              <div class="bar-col"><span class="bar-fill" style="height: 90%;"></span><span class="bar-day">W</span></div>
+              <div class="bar-col"><span class="bar-fill" style="height: 60%;"></span><span class="bar-day">T</span></div>
+              <div class="bar-col"><span class="bar-fill" style="height: 85%;"></span><span class="bar-day">F</span></div>
+              <div class="bar-col active-bar"><span class="bar-fill" style="height: 95%;"></span><span class="bar-day">S</span></div>
+              <div class="bar-col"><span class="bar-fill" style="height: 50%;"></span><span class="bar-day">S</span></div>
+            </div>
+            <div class="float-card-footer">
+              <span class="activity-metric"><strong>92%</strong> of weekly goal crushed</span>
+            </div>
+          </div>
+
+          <!-- Floating Card 2: Calories Tracking -->
+          <div class="floating-card float-calories" aria-label="Calories Tracking Card">
+            <div class="flame-icon-box" aria-hidden="true">
+              <i class="fa-solid fa-fire-flame-curved"></i>
+            </div>
+            <div class="calories-details">
+              <span class="calories-label">Active Calories</span>
+              <div class="calories-amount">
+                <span class="calories-val counter" data-target="840">840</span>
+                <span class="calories-target">/ 1,000 kcal</span>
+              </div>
+              <div class="mini-progress-track">
+                <div class="mini-progress-bar" style="width: 84%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Card 3: Workout Streak Badge -->
+          <div class="floating-card float-streak" aria-label="Workout Streak Badge">
+            <div class="streak-icon-box" aria-hidden="true">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div class="streak-details">
+              <div class="streak-count">
+                <span class="streak-number counter" data-target="18">18</span> Days
+              </div>
+              <span class="streak-badge-tag">Personal Record! 🔥</span>
+            </div>
+          </div>
+
+          <!-- Floating Pill: Live Heart Rate Zone -->
+          <div class="floating-pill float-heart-rate" aria-label="Heart Rate Zone Pill">
+            <span class="heart-pulse-icon" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+            <span class="hr-reading"><strong>142 BPM</strong> &bull; Peak Zone</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Partner / Wearable Ecosystem Bar -->
+      <div class="container ecosystem-container reveal-on-scroll">
+        <p class="ecosystem-heading">SEAMLESS INTEGRATION WITH ELITE FITNESS ECOSYSTEMS</p>
+        <div class="ecosystem-brands" aria-label="Supported Fitness Wearables and Apps">
+          <div class="eco-brand-item"><i class="fa-brands fa-apple"></i> Apple Health</div>
+          <div class="eco-brand-item"><i class="fa-solid fa-clock"></i> Garmin Connect</div>
+          <div class="eco-brand-item"><i class="fa-solid fa-ring"></i> Whoop 4.0</div>
+          <div class="eco-brand-item"><i class="fa-brands fa-strava"></i> Strava Sync</div>
+          <div class="eco-brand-item"><i class="fa-brands fa-google"></i> Google Fit</div>
+          <div class="eco-brand-item"><i class="fa-solid fa-person-running"></i> Polar Flow</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 5. FEATURES SECTION                                                     -->
+    <!-- ======================================================================= -->
+    <section class="features-section section-padding" id="features">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-cubes text-lime"></i>
+            <span>CORE CAPABILITIES</span>
+          </div>
+          <h2 class="section-title">Everything You Need to Level Up</h2>
+          <p class="section-description">
+            Powerful tools designed to make every workout count. Built on sports science, progressive overload, and intelligent tracking.
+          </p>
+        </div>
+
+        <!-- 6 Feature Cards Grid -->
+        <div class="features-grid">
+          
+          <!-- Feature 1: Smart Workout Plans -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-brain feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">Adaptive AI</span>
+            <h3 class="feature-card-title">Smart Workout Plans</h3>
+            <p class="feature-card-text">
+              Personalized workout plans based on fitness goals, recovery readiness, and available equipment. Dynamically adjusts weights and sets each week.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> Auto-progressive overload</span>
+            </div>
+          </article>
+
+          <!-- Feature 2: Progress Tracking -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-chart-line feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">Precision Logs</span>
+            <h3 class="feature-card-title">Progress Tracking</h3>
+            <p class="feature-card-text">
+              Track workouts, progress, consistency, and achievements. Log sets, reps, RPE, rest timers, and estimated 1RM with a frictionless interface.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> Rep-by-rep volume index</span>
+            </div>
+          </article>
+
+          <!-- Feature 3: Performance Analytics -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-chart-pie feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">Data Engine</span>
+            <h3 class="feature-card-title">Performance Analytics</h3>
+            <p class="feature-card-text">
+              Visualize your workout performance and fitness trends. Pinpoint muscle fatigue balance, weekly tonnage, and recovery trends in interactive charts.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> Interactive velocity graphs</span>
+            </div>
+          </article>
+
+          <!-- Feature 4: Goal Setting -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-bullseye feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">Milestone Drive</span>
+            <h3 class="feature-card-title">Goal Setting</h3>
+            <p class="feature-card-text">
+              Set fitness goals and track your progress toward them. Whether breaking a 300lb deadlift or cutting body fat, milestone roadmaps keep you aligned.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> Predictive milestone dates</span>
+            </div>
+          </article>
+
+          <!-- Feature 5: Workout Library -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-layer-group feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">500+ Routines</span>
+            <h3 class="feature-card-title">Workout Library</h3>
+            <p class="feature-card-text">
+              Access a variety of workouts for different fitness levels. From hypertrophy splits and powerbuilding to calisthenics, HIIT, and mobility flows.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> HD video form guides</span>
+            </div>
+          </article>
+
+          <!-- Feature 6: Daily Motivation -->
+          <article class="feature-card reveal-on-scroll">
+            <div class="feature-card-glow" aria-hidden="true"></div>
+            <div class="feature-icon-wrapper">
+              <i class="fa-solid fa-fire feature-icon"></i>
+            </div>
+            <span class="feature-pill-tag">Habit Science</span>
+            <h3 class="feature-card-title">Daily Motivation</h3>
+            <p class="feature-card-text">
+              Stay consistent with streaks, reminders, and achievements. Unlock badges, compete on anonymous squad leaderboards, and build lifelong momentum.
+            </p>
+            <div class="feature-card-footer">
+              <span class="feature-metric"><i class="fa-solid fa-circle-check text-lime"></i> Smart streak freeze &amp; alerts</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 6. PRODUCT SHOWCASE SECTION (DASHBOARD MOCKUP)                           -->
+    <!-- ======================================================================= -->
+    <section class="showcase-section section-padding" id="showcase">
+      <div class="container">
+        
+        <!-- Showcase Layout: Text column + Interactive Dashboard UI Mockup -->
+        <div class="showcase-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-gauge-high text-lime"></i>
+            <span>DASHBOARD PREVIEW</span>
+          </div>
+          <h2 class="section-title">Your Fitness. Your Data. Your Progress.</h2>
+          <p class="section-description">
+            Experience the command center designed for modern athletes. See every rep, set, and calorie transformed into crystal-clear actionable growth.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          
+          <!-- Left / Descriptive Highlights -->
+          <div class="showcase-info-col reveal-on-scroll">
+            <div class="info-highlight-card active" data-highlight="realtime">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-tower-broadcast"></i>
+              </div>
+              <div class="highlight-text">
+                <h3>Real-Time Tracking</h3>
+                <p>Sync your Bluetooth heart rate monitors, smart barbell collars, and wearable bands for live biometric logging during your training session.</p>
+              </div>
+            </div>
+
+            <div class="info-highlight-card" data-highlight="visualization">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-chart-column"></i>
+              </div>
+              <div class="highlight-text">
+                <h3>Progress Visualization</h3>
+                <p>Interactive weekly load charts, muscle group volume heatmaps, and trendlines that show you exactly when you hit a personal record.</p>
+              </div>
+            </div>
+
+            <div class="info-highlight-card" data-highlight="insights">
+              <div class="highlight-icon-box">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div class="highlight-text">
+                <h3>Personalized Insights</h3>
+                <p>Trainlyze calculates your Central Nervous System (CNS) fatigue index and suggests deload periods or weight increases before you stall.</p>
+              </div>
+            </div>
+
+            <div class="showcase-cta-wrap">
+              <a href="#pricing" class="btn btn-primary">
+                <span>Unlock Your Analytics</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right / Full Pure HTML & CSS Dashboard Interface Mockup -->
+          <div class="showcase-mockup-col reveal-on-scroll">
+            <div class="dashboard-window" aria-label="Trainlyze Interactive SaaS Dashboard Interface Mockup">
+              
+              <!-- Dashboard Window Header -->
+              <div class="dash-window-header">
+                <div class="window-controls" aria-hidden="true">
+                  <span class="ctrl-dot dot-red"></span>
+                  <span class="ctrl-dot dot-yellow"></span>
+                  <span class="ctrl-dot dot-green"></span>
+                </div>
+                <div class="window-title-bar">
+                  <span class="app-title-chip"><i class="fa-solid fa-shield-halved text-lime"></i> app.trainlyze.com / athlete-portal</span>
+                </div>
+                <div class="window-live-status">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  <span>SYNCED</span>
+                </div>
+              </div>
+
+              <!-- Dashboard Body -->
+              <div class="dash-body">
+                
+                <!-- Dashboard Top Navigation / Profile Row -->
+                <div class="dash-top-bar">
+                  <div class="dash-welcome">
+                    <span class="greeting-text">Welcome back,</span>
+                    <h4 class="athlete-name">Alex Rivera <span class="badge-tier">PRO ATHLETE</span></h4>
+                  </div>
+                  <div class="dash-date-filter">
+                    <span class="filter-pill active">This Week</span>
+                    <span class="filter-pill">Month</span>
+                    <span class="filter-pill">Year</span>
+                  </div>
+                </div>
+
+                <!-- 4 KPI Stat Widgets -->
+                <div class="dash-kpi-grid">
+                  
+                  <div class="kpi-card">
+                    <div class="kpi-header">
+                      <span class="kpi-label">Total Volume</span>
+                      <i class="fa-solid fa-weight-hanging text-lime"></i>
+                    </div>
+                    <div class="kpi-value">42,850 <span class="kpi-unit">kg</span></div>
+                    <div class="kpi-footer text-positive">
+                      <i class="fa-solid fa-arrow-trend-up"></i> +14.2% vs last week
+                    </div>
+                  </div>
+
+                  <div class="kpi-card">
+                    <div class="kpi-header">
+                      <span class="kpi-label">Calories Burned</span>
+                      <i class="fa-solid fa-fire text-lime"></i>
+                    </div>
+                    <div class="kpi-value">3,420 <span class="kpi-unit">kcal</span></div>
+                    <div class="kpi-footer text-positive">
+                      <i class="fa-solid fa-check"></i> Goal 3,200 reached
+                    </div>
+                  </div>
+
+                  <div class="kpi-card">
+                    <div class="kpi-header">
+                      <span class="kpi-label">Workout Duration</span>
+                      <i class="fa-solid fa-stopwatch text-lime"></i>
+                    </div>
+                    <div class="kpi-value">6h 45m</div>
+                    <div class="kpi-footer text-muted">
+                      <i class="fa-solid fa-calendar-check"></i> 5 Sessions logged
+                    </div>
+                  </div>
+
+                  <div class="kpi-card highlight-card">
+                    <div class="kpi-header">
+                      <span class="kpi-label">Current Streak</span>
+                      <i class="fa-solid fa-bolt text-lime"></i>
+                    </div>
+                    <div class="kpi-value text-lime">18 <span class="kpi-unit">Days</span></div>
+                    <div class="kpi-footer text-lime">
+                      <i class="fa-solid fa-fire"></i> Elite Tier Streak
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Interactive Weekly Activity Bar Chart Area -->
+                <div class="dash-chart-section">
+                  <div class="chart-header">
+                    <div>
+                      <h4 class="chart-title">Weekly Workout Activity &amp; Load</h4>
+                      <p class="chart-subtitle">Daily training volume distribution (Tonnage vs Recovery)</p>
+                    </div>
+                    <div class="chart-legend" aria-hidden="true">
+                      <span class="legend-item"><span class="legend-color color-lime"></span> Active Workout</span>
+                      <span class="legend-item"><span class="legend-color color-muted"></span> Target Baseline</span>
+                    </div>
+                  </div>
+
+                  <!-- Pure CSS/HTML Bar Chart -->
+                  <div class="interactive-chart-canvas" aria-label="Weekly Workout Activity Chart">
+                    <div class="chart-bar-group" data-day="Mon" data-volume="5,200 kg" data-duration="60 min">
+                      <div class="chart-bar" style="height: 55%;"><span class="bar-tooltip">5,200 kg &bull; 60m</span></div>
+                      <span class="day-label">Mon</span>
+                    </div>
+
+                    <div class="chart-bar-group" data-day="Tue" data-volume="7,800 kg" data-duration="75 min">
+                      <div class="chart-bar" style="height: 75%;"><span class="bar-tooltip">7,800 kg &bull; 75m</span></div>
+                      <span class="day-label">Tue</span>
+                    </div>
+
+                    <div class="chart-bar-group rest-day" data-day="Wed" data-volume="0 kg" data-duration="Rest">
+                      <div class="chart-bar" style="height: 18%;"><span class="bar-tooltip">Active Rest &bull; Mobility</span></div>
+                      <span class="day-label">Wed</span>
+                    </div>
+
+                    <div class="chart-bar-group" data-day="Thu" data-volume="8,950 kg" data-duration="85 min">
+                      <div class="chart-bar" style="height: 88%;"><span class="bar-tooltip">8,950 kg &bull; 85m</span></div>
+                      <span class="day-label">Thu</span>
+                    </div>
+
+                    <div class="chart-bar-group" data-day="Fri" data-volume="6,400 kg" data-duration="65 min">
+                      <div class="chart-bar" style="height: 65%;"><span class="bar-tooltip">6,400 kg &bull; 65m</span></div>
+                      <span class="day-label">Fri</span>
+                    </div>
+
+                    <div class="chart-bar-group peak-day" data-day="Sat" data-volume="10,500 kg" data-duration="90 min">
+                      <div class="chart-bar" style="height: 98%;"><span class="bar-tooltip">10,500 kg &bull; 90m (PR)</span></div>
+                      <span class="day-label">Sat</span>
+                    </div>
+
+                    <div class="chart-bar-group" data-day="Sun" data-volume="4,000 kg" data-duration="45 min">
+                      <div class="chart-bar" style="height: 40%;"><span class="bar-tooltip">4,000 kg &bull; 45m</span></div>
+                      <span class="day-label">Sun</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Goal Progress Bar Section -->
+                <div class="dash-goal-row">
+                  <div class="goal-header">
+                    <span class="goal-title"><i class="fa-solid fa-trophy text-lime"></i> Monthly Hypertrophy Milestone</span>
+                    <span class="goal-percentage text-lime"><strong>82%</strong> Complete</span>
+                  </div>
+                  <div class="goal-progress-track">
+                    <div class="goal-progress-fill" style="width: 82%;"></div>
+                  </div>
+                  <div class="goal-subtext">3,850 kg remaining to hit your all-time monthly target of 50,000 kg</div>
+                </div>
+
+                <!-- Workout History Section -->
+                <div class="dash-history-section">
+                  <div class="history-header">
+                    <h5 class="history-title">Recent Workout History</h5>
+                    <span class="history-view-all">View All (34)</span>
+                  </div>
+                  
+                  <div class="history-list">
+                    
+                    <div class="history-item">
+                      <div class="history-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                      <div class="history-details">
+                        <span class="history-name">Upper Body Power (Chest &amp; Back)</span>
+                        <span class="history-meta">Yesterday &bull; 65 min &bull; 12 sets</span>
+                      </div>
+                      <div class="history-stats">
+                        <span class="history-cals">720 kcal</span>
+                        <span class="badge-pr">NEW PR</span>
+                      </div>
+                    </div>
+
+                    <div class="history-item">
+                      <div class="history-icon"><i class="fa-solid fa-person-walking"></i></div>
+                      <div class="history-details">
+                        <span class="history-name">Lower Body Hypertrophy (Quads &amp; Glutes)</span>
+                        <span class="history-meta">2 days ago &bull; 58 min &bull; 10 sets</span>
+                      </div>
+                      <div class="history-stats">
+                        <span class="history-cals">650 kcal</span>
+                        <span class="badge-complete">COMPLETED</span>
+                      </div>
+                    </div>
+
+                    <div class="history-item">
+                      <div class="history-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                      <div class="history-details">
+                        <span class="history-name">High Intensity Interval Cardio (Zone 4)</span>
+                        <span class="history-meta">4 days ago &bull; 35 min &bull; 8 intervals</span>
+                      </div>
+                      <div class="history-stats">
+                        <span class="history-cals">480 kcal</span>
+                        <span class="badge-complete">COMPLETED</span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- INTERACTIVE WORKOUT & VOLUME SPLIT CALCULATOR                           -->
+    <!-- ======================================================================= -->
+    <section class="calculator-section section-padding" id="workouts">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-calculator text-lime"></i>
+            <span>INTERACTIVE TOOL</span>
+          </div>
+          <h2 class="section-title">Experience the Trainlyze Intelligence</h2>
+          <p class="section-description">
+            Customize your training parameters below to see how our progressive volume engine structures your ideal weekly split.
+          </p>
+        </div>
+
+        <div class="calc-card reveal-on-scroll">
+          <div class="calc-grid">
+            
+            <!-- Controls Column -->
+            <div class="calc-controls">
+              <h3 class="calc-subtitle">Configure Your Athlete Profile</h3>
+              
+              <!-- Fitness Goal Selector -->
+              <div class="form-group">
+                <label class="form-label" for="calc-goal">Primary Fitness Goal:</label>
+                <div class="goal-pill-selector" role="radiogroup" aria-label="Select fitness goal">
+                  <button type="button" class="goal-pill active" data-goal="strength">Strength &amp; Power</button>
+                  <button type="button" class="goal-pill" data-goal="hypertrophy">Muscle Hypertrophy</button>
+                  <button type="button" class="goal-pill" data-goal="endurance">Conditioning &amp; Fat Loss</button>
+                </div>
+              </div>
+
+              <!-- Days per week slider -->
+              <div class="form-group">
+                <div class="slider-header">
+                  <label class="form-label" for="days-range">Weekly Training Frequency:</label>
+                  <span class="slider-val-badge" id="days-val-badge">4 Days / Week</span>
+                </div>
+                <input type="range" id="days-range" min="3" max="6" value="4" step="1" class="custom-range" aria-label="Days per week slider">
+                <div class="range-labels">
+                  <span>3 Days</span>
+                  <span>4 Days</span>
+                  <span>5 Days</span>
+                  <span>6 Days</span>
+                </div>
+              </div>
+
+              <!-- Fitness Level -->
+              <div class="form-group">
+                <label class="form-label" for="fitness-level">Experience Level:</label>
+                <select id="fitness-level" class="custom-select" aria-label="Experience level select">
+                  <option value="beginner">Beginner (0-1 Years Training)</option>
+                  <option value="intermediate" selected>Intermediate (1-3 Years Training)</option>
+                  <option value="advanced">Advanced (3+ Years Training)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Calculated Output Column -->
+            <div class="calc-results">
+              <div class="calc-results-header">
+                <span class="preview-badge"><i class="fa-solid fa-microchip text-lime"></i> AI SPLIT RECOMMENDATION</span>
+                <h4 class="calc-plan-name" id="calc-split-title">Upper / Lower Strength Progression</h4>
+              </div>
+
+              <div class="calc-metrics-row">
+                <div class="calc-metric-box">
+                  <span class="calc-metric-title">Target Weekly Sets</span>
+                  <span class="calc-metric-val text-lime" id="calc-sets-val">68 Sets</span>
+                </div>
+                <div class="calc-metric-box">
+                  <span class="calc-metric-title">Est. Weekly Caloric Burn</span>
+                  <span class="calc-metric-val" id="calc-cals-val">2,950 kcal</span>
+                </div>
+                <div class="calc-metric-box">
+                  <span class="calc-metric-title">Optimal Rest Period</span>
+                  <span class="calc-metric-val" id="calc-rest-val">90 - 120s</span>
+                </div>
+              </div>
+
+              <!-- Recommended Day Split Preview -->
+              <div class="split-schedule-preview" id="split-schedule-container">
+                <div class="schedule-day-pill"><span class="day-tag">Day 1</span> Upper Body Push/Pull</div>
+                <div class="schedule-day-pill"><span class="day-tag">Day 2</span> Lower Body Squat Focus</div>
+                <div class="schedule-day-pill rest"><span class="day-tag">Day 3</span> Active Recovery</div>
+                <div class="schedule-day-pill"><span class="day-tag">Day 4</span> Upper Hypertrophy</div>
+                <div class="schedule-day-pill"><span class="day-tag">Day 5</span> Lower Hinge &amp; Core</div>
+              </div>
+
+              <div class="calc-action-row">
+                <a href="#pricing" class="btn btn-primary btn-full">
+                  <span>Activate This Workout Split in Trainlyze</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 7. HOW IT WORKS SECTION                                                 -->
+    <!-- ======================================================================= -->
+    <section class="how-it-works-section section-padding" id="how-it-works">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-route text-lime"></i>
+            <span>SIMPLE 3-STEP PROCESS</span>
+          </div>
+          <h2 class="section-title">How Trainlyze Elevates Your Fitness</h2>
+          <p class="section-description">
+            Three straightforward steps from where you are today to your strongest self. No confusion, no wasted effort.
+          </p>
+        </div>
+
+        <!-- 3 Steps Grid with Connecting Line -->
+        <div class="steps-wrapper">
+          <div class="steps-line" aria-hidden="true"></div>
+
+          <div class="steps-grid">
+            
+            <!-- STEP 01 -->
+            <div class="step-card reveal-on-scroll">
+              <div class="step-number-box">
+                <span class="step-num">01</span>
+                <div class="step-num-glow" aria-hidden="true"></div>
+              </div>
+              <div class="step-icon-bubble">
+                <i class="fa-solid fa-user-gear"></i>
+              </div>
+              <h3 class="step-title">Create Your Profile</h3>
+              <p class="step-description">
+                Set up your fitness profile, input your baseline metrics, designate available gym or home equipment, and define your core target milestones.
+              </p>
+              <div class="step-pill">1-Minute Onboarding</div>
+            </div>
+
+            <!-- STEP 02 -->
+            <div class="step-card reveal-on-scroll">
+              <div class="step-number-box">
+                <span class="step-num">02</span>
+                <div class="step-num-glow" aria-hidden="true"></div>
+              </div>
+              <div class="step-icon-bubble">
+                <i class="fa-solid fa-dumbbell"></i>
+              </div>
+              <h3 class="step-title">Start Training</h3>
+              <p class="step-description">
+                Choose workouts tailored to your split, follow guided sets with automated rest timers, and let our adaptive algorithm suggest optimal progressive weights.
+              </p>
+              <div class="step-pill">Guided Workouts</div>
+            </div>
+
+            <!-- STEP 03 -->
+            <div class="step-card reveal-on-scroll">
+              <div class="step-number-box">
+                <span class="step-num">03</span>
+                <div class="step-num-glow" aria-hidden="true"></div>
+              </div>
+              <div class="step-icon-bubble">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <h3 class="step-title">Track Your Progress</h3>
+              <p class="step-description">
+                Monitor your progress curves, celebrate breakthrough personal records, and inspect recovery metrics to transform your physical performance.
+              </p>
+              <div class="step-pill">Measurable Gains</div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 8. PRICING SECTION                                                      -->
+    <!-- ======================================================================= -->
+    <section class="pricing-section section-padding" id="pricing">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-tag text-lime"></i>
+            <span>TRANSPARENT PRICING</span>
+          </div>
+          <h2 class="section-title">Invest in Your Strongest Self</h2>
+          <p class="section-description">
+            Choose the plan that fits your ambition. Start free, upgrade whenever you want, and cancel anytime with a single click.
+          </p>
+
+          <!-- Interactive Billing Toggle Switch -->
+          <div class="pricing-toggle-wrap">
+            <span class="billing-label" id="monthly-label">Monthly</span>
+            <button 
+              type="button" 
+              class="billing-switch" 
+              id="billing-toggle" 
+              role="switch" 
+              aria-checked="false" 
+              aria-labelledby="monthly-label yearly-label"
+            >
+              <span class="switch-handle"></span>
+            </button>
+            <span class="billing-label" id="yearly-label">
+              Yearly 
+              <span class="save-discount-badge">Save 20% + 2 Mo Free</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Cards Grid -->
+        <div class="pricing-grid">
+          
+          <!-- PLAN 1: STARTER -->
+          <div class="pricing-card reveal-on-scroll" data-plan="starter">
+            <div class="plan-header">
+              <h3 class="plan-name">STARTER</h3>
+              <p class="plan-subtitle">Essential tracking for fitness beginners getting into the habit.</p>
+              <div class="plan-price-wrap">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="0" data-yearly="0">0</span>
+                <span class="price-period">/month</span>
+              </div>
+              <span class="billed-note">Free forever &bull; No card required</span>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features-list">
+              <li><i class="fa-solid fa-check text-lime"></i> <strong>5 Workouts</strong> per month</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Basic progress tracking</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Access to basic workout library</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Community access</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Mobile web app sync</li>
+              <li class="feature-disabled"><i class="fa-solid fa-xmark text-muted"></i> Advanced analytics</li>
+              <li class="feature-disabled"><i class="fa-solid fa-xmark text-muted"></i> AI personalized workout plans</li>
+            </ul>
+
+            <div class="plan-cta-wrapper">
+              <button type="button" class="btn btn-outline btn-full plan-btn" data-plan-name="Starter">
+                Get Started Free
+              </button>
+            </div>
+          </div>
+
+          <!-- PLAN 2: PRO (POPULAR) -->
+          <div class="pricing-card card-popular reveal-on-scroll" data-plan="pro">
+            <!-- Popular Badge -->
+            <div class="popular-ribbon">
+              <i class="fa-solid fa-bolt"></i> MOST POPULAR
+            </div>
+
+            <div class="plan-header">
+              <h3 class="plan-name text-lime">PRO</h3>
+              <p class="plan-subtitle">For dedicated athletes chasing real hypertrophy and strength gains.</p>
+              <div class="plan-price-wrap">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="12" data-yearly="9.60">12</span>
+                <span class="price-period">/month</span>
+              </div>
+              <span class="billed-note" id="pro-billing-sub">Billed monthly &bull; Cancel anytime</span>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features-list">
+              <li><i class="fa-solid fa-check text-lime"></i> <strong>Unlimited</strong> workouts</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Advanced analytics &amp; volume curves</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Personalized AI workout plans</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Full workout library (500+ routines)</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Goal tracking &amp; PR milestone alerts</li>
+              <li><i class="fa-solid fa-check text-lime"></i> In-depth progress reports</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Apple Watch &amp; Garmin live sync</li>
+            </ul>
+
+            <div class="plan-cta-wrapper">
+              <button type="button" class="btn btn-primary btn-full plan-btn popular-btn" data-plan-name="Pro">
+                Start Pro Trial
+              </button>
+              <span class="trial-note">Includes 14-day free trial</span>
+            </div>
+          </div>
+
+          <!-- PLAN 3: ELITE -->
+          <div class="pricing-card reveal-on-scroll" data-plan="elite">
+            <div class="plan-header">
+              <h3 class="plan-name">ELITE</h3>
+              <p class="plan-subtitle">For competitive athletes requiring maximal performance guidance.</p>
+              <div class="plan-price-wrap">
+                <span class="price-currency">$</span>
+                <span class="price-amount" data-monthly="24" data-yearly="19.20">24</span>
+                <span class="price-period">/month</span>
+              </div>
+              <span class="billed-note" id="elite-billing-sub">Billed monthly &bull; Cancel anytime</span>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features-list">
+              <li><i class="fa-solid fa-check text-lime"></i> <strong>Everything in Pro</strong></li>
+              <li><i class="fa-solid fa-check text-lime"></i> Advanced training insights &amp; CNS fatigue</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Premium workout programs from pro coaches</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Priority 24/7 dedicated support</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Exclusive features &amp; beta lab drops</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Monthly video form check review</li>
+            </ul>
+
+            <div class="plan-cta-wrapper">
+              <button type="button" class="btn btn-outline btn-full plan-btn" data-plan-name="Elite">
+                Go Elite
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Guarantee & Payment Trust Badge -->
+        <div class="pricing-guarantee-bar reveal-on-scroll">
+          <div class="guarantee-item">
+            <i class="fa-solid fa-shield-halved text-lime"></i>
+            <span>30-Day Money-Back Guarantee</span>
+          </div>
+          <div class="guarantee-item">
+            <i class="fa-solid fa-lock text-lime"></i>
+            <span>256-Bit Encrypted Secure Checkout</span>
+          </div>
+          <div class="guarantee-item">
+            <i class="fa-solid fa-rotate-left text-lime"></i>
+            <span>Instant Cancellation Without Penalties</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 9. TESTIMONIALS SECTION                                                 -->
+    <!-- ======================================================================= -->
+    <section class="testimonials-section section-padding" id="testimonials">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-quote-left text-lime"></i>
+            <span>ATHLETE SUCCESS STORIES</span>
+          </div>
+          <h2 class="section-title">Real Progress From Real Athletes</h2>
+          <p class="section-description">
+            Discover how dedicated trainers and competitors use Trainlyze to break through plateaus and achieve verifiable milestones.
+          </p>
+        </div>
+
+        <!-- 3 Testimonial Cards Grid -->
+        <div class="testimonials-grid">
+          
+          <!-- Testimonial 1: Marcus -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-glow" aria-hidden="true"></div>
+            <div class="testimonial-top">
+              <div class="user-meta">
+                <img src="assets/images/avatar-marcus.svg" alt="Marcus Vance avatar" class="user-avatar" width="56" height="56">
+                <div>
+                  <h3 class="user-name">Marcus Vance</h3>
+                  <p class="user-role">CrossFit Competitor &amp; Coach</p>
+                </div>
+              </div>
+              <div class="card-rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <p class="testimonial-quote">
+              "Trainlyze completely overhauled my workout programming. The volume analytics showed me I was under-recovering on leg days. Within 8 weeks, I added 25kg to my squat and broke through a 2-year plateau."
+            </p>
+
+            <div class="testimonial-footer">
+              <span class="achievement-pill"><i class="fa-solid fa-award text-lime"></i> +25kg Squat PR</span>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Member</span>
+            </div>
+          </article>
+
+          <!-- Testimonial 2: Elena -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-glow" aria-hidden="true"></div>
+            <div class="testimonial-top">
+              <div class="user-meta">
+                <img src="assets/images/avatar-elena.svg" alt="Elena Rostova avatar" class="user-avatar" width="56" height="56">
+                <div>
+                  <h3 class="user-name">Elena Rostova</h3>
+                  <p class="user-role">Marathon Runner &amp; Hybrid Athlete</p>
+                </div>
+              </div>
+              <div class="card-rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <p class="testimonial-quote">
+              "The streak tracking and recovery score keep me honest and injury-free. Having my cardio pacing and strength split in one clean dashboard has saved me hours of manual logging every week."
+            </p>
+
+            <div class="testimonial-footer">
+              <span class="achievement-pill"><i class="fa-solid fa-award text-lime"></i> 10K PR: 41:20</span>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Member</span>
+            </div>
+          </article>
+
+          <!-- Testimonial 3: David -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-glow" aria-hidden="true"></div>
+            <div class="testimonial-top">
+              <div class="user-meta">
+                <img src="assets/images/avatar-david.svg" alt="David Chen avatar" class="user-avatar" width="56" height="56">
+                <div>
+                  <h3 class="user-name">David Chen</h3>
+                  <p class="user-role">Software Engineer &amp; Powerlifter</p>
+                </div>
+              </div>
+              <div class="card-rating" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <p class="testimonial-quote">
+              "As a busy engineer, I need efficiency and hard numbers. Trainlyze's smart workout plans adapt seamlessly to my schedule, and the visual progress charts keep motivation sky-high."
+            </p>
+
+            <div class="testimonial-footer">
+              <span class="achievement-pill"><i class="fa-solid fa-award text-lime"></i> 180 Days Consistent</span>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Member</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 10. FAQ SECTION                                                         -->
+    <!-- ======================================================================= -->
+    <section class="faq-section section-padding" id="faq">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-on-scroll">
+          <div class="section-badge">
+            <i class="fa-solid fa-circle-question text-lime"></i>
+            <span>GOT QUESTIONS?</span>
+          </div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">
+            Everything you need to know about getting started, managing subscriptions, and leveling up with Trainlyze.
+          </p>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-accordion reveal-on-scroll" id="faqAccordion">
+          
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-1" id="faq-q-1">
+              <span class="faq-title">What is Trainlyze?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-1" role="region" aria-labelledby="faq-q-1">
+              <div class="faq-content">
+                <p>
+                  Trainlyze is an all-in-one smart fitness and workout tracking platform engineered to help athletes and fitness enthusiasts optimize workouts, track progressive overload, analyze recovery biometrics, and achieve verifiable results. Our platform combines sports science algorithms with an intuitive dark-mode interface.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-2" id="faq-q-2">
+              <span class="faq-title">Is Trainlyze free to use?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-2" role="region" aria-labelledby="faq-q-2">
+              <div class="faq-content">
+                <p>
+                  Yes! Our <strong>Starter Plan</strong> is 100% free forever. It includes access to 5 workouts per month, basic progress tracking, access to our fundamental workout library, and community forum access without requiring a credit card.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-3" id="faq-q-3">
+              <span class="faq-title">Can I cancel my subscription anytime?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-3" role="region" aria-labelledby="faq-q-3">
+              <div class="faq-content">
+                <p>
+                  Absolutely. You can cancel or change your plan at any time with a single click from your profile account settings. There are no lock-in contracts, cancellation fees, or awkward phone calls. If you cancel, your Pro or Elite benefits remain active until the end of your billing cycle.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-4" id="faq-q-4">
+              <span class="faq-title">Does Trainlyze work on mobile?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-4" role="region" aria-labelledby="faq-q-4">
+              <div class="faq-content">
+                <p>
+                  Yes, Trainlyze is fully responsive and designed mobile-first. You can use it smoothly on any iPhone, iPad, Android phone, tablet, or desktop browser. It can also be added directly to your home screen as a Progressive Web App (PWA) for instant offline workout logging at the gym.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-5" id="faq-q-5">
+              <span class="faq-title">How can I track my progress?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-5" role="region" aria-labelledby="faq-q-5">
+              <div class="faq-content">
+                <p>
+                  Trainlyze logs every set, rep, weight, and rest interval you perform. Our analytics engine automatically computes your estimated 1RM (One Rep Max), weekly tonnage, muscle recovery index, and workout streaks. You can view all metrics in interactive visual graphs or export your raw training data anytime.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-6" id="faq-q-6">
+              <span class="faq-title">Which plan is right for me?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer" id="faq-ans-6" role="region" aria-labelledby="faq-q-6">
+              <div class="faq-content">
+                <p>
+                  If you are just establishing your training habit, the <strong>Starter</strong> plan is ideal. If you hit the gym 3 to 6 times a week and want automated progressive overload, AI workout adjustments, and wearable sync, the <strong>Pro</strong> plan is our most popular choice. Competitive athletes seeking custom coaching reviews should choose <strong>Elite</strong>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 11. FINAL CTA SECTION                                                   -->
+    <!-- ======================================================================= -->
+    <section class="final-cta-section section-padding">
+      <div class="container">
+        <div class="final-cta-box reveal-on-scroll">
+          <div class="cta-glow-element" aria-hidden="true"></div>
+          
+          <div class="cta-badge">
+            <span class="pulsing-dot" aria-hidden="true"></span>
+            <span>START YOUR TRANSFORMATION</span>
+          </div>
+
+          <h2 class="cta-title">YOUR NEXT LEVEL STARTS TODAY.</h2>
+          <p class="cta-description">
+            Stop guessing. Start progressing. Make every workout count. Join over 10,000+ athletes who trust Trainlyze for data-driven results.
+          </p>
+
+          <div class="cta-actions-group">
+            <button type="button" class="btn btn-primary btn-lg open-signup-trigger">
+              <span>Start Training Today</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <a href="#pricing" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-tags" aria-hidden="true"></i>
+              <span>View Plans</span>
+            </a>
+          </div>
+
+          <div class="cta-features-check" aria-label="Platform Highlights">
+            <span><i class="fa-solid fa-check text-lime"></i> No credit card required</span>
+            <span><i class="fa-solid fa-check text-lime"></i> 14-day free Pro trial</span>
+            <span><i class="fa-solid fa-check text-lime"></i> Cancel anytime</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- 12. FOOTER                                                                -->
+  <!-- ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      
+      <!-- Top Grid -->
+      <div class="footer-grid">
+        
+        <!-- Brand Info -->
+        <div class="footer-col brand-col">
+          <a href="#hero" class="brand-logo footer-logo" aria-label="Trainlyze Homepage">
+            <div class="logo-mark">
+              <img src="assets/images/logo.svg" alt="Trainlyze Logo Icon" width="34" height="34">
+            </div>
+            <span class="brand-name">TRAIN<span class="lime-text">LYZE</span></span>
+          </a>
+          <p class="brand-tagline">TRAIN. TRACK. TRANSFORM.</p>
+          <p class="brand-desc">
+            Empowering athletes with data-driven training intelligence, progressive overload algorithms, and scientific recovery insights.
+          </p>
+          
+          <!-- Social Media Icons -->
+          <div class="social-links" aria-label="Trainlyze Social Channels">
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Trainlyze on X Twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Trainlyze on Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Trainlyze on YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Trainlyze on GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Trainlyze Community Discord">
+              <i class="fa-brands fa-discord"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#showcase">Dashboard</a></li>
+            <li><a href="#workouts">Workouts</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Features Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Smart Workout Plans</a></li>
+            <li><a href="#features">Progress Tracking</a></li>
+            <li><a href="#features">Performance Analytics</a></li>
+            <li><a href="#features">Goal Setting</a></li>
+            <li><a href="#features">Workout Library</a></li>
+            <li><a href="#features">Daily Motivation</a></li>
+            <li><a href="#showcase">Wearable Sync</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Contact -->
+        <div class="footer-col newsletter-col">
+          <h4 class="footer-heading">Stay in the Loop</h4>
+          <p class="newsletter-desc">Subscribe to receive science-based training tips, workout splits, and platform updates.</p>
+          
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="input-with-button">
+              <label for="newsletter-email" class="sr-only">Email address for newsletter</label>
+              <input 
+                type="email" 
+                id="newsletter-email" 
+                name="email" 
+                placeholder="Enter your email address" 
+                class="newsletter-input" 
+                required
+                autocomplete="email"
+              >
+              <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe to newsletter">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="form-feedback" id="newsletter-feedback" role="alert" aria-live="polite"></div>
+          </form>
+
+          <div class="contact-mini">
+            <i class="fa-regular fa-envelope text-lime"></i>
+            <span>support@trainlyze.com</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <p class="copyright-text">
+          &copy; 2026 Trainlyze Inc. All rights reserved. Built for Peak Human Performance.
+        </p>
+        <div class="legal-links">
+          <a href="#privacy" class="legal-link" id="link-privacy">Privacy Policy</a>
+          <span class="legal-divider">&bull;</span>
+          <a href="#terms" class="legal-link" id="link-terms">Terms of Service</a>
+          <span class="legal-divider">&bull;</span>
+          <a href="#cookies" class="legal-link" id="link-cookies">Cookie Settings</a>
+          <span class="legal-divider">&bull;</span>
+          <a href="#security" class="legal-link" id="link-security">Security</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- MODALS & ACCESSIBLE DIALOGS                                               -->
+  <!-- ========================================================================= -->
+
+  <!-- 1. Authentication Dialog (Login / Sign Up) -->
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" id="auth-modal-close" aria-label="Close dialog">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-logo">
+          <img src="assets/images/logo.svg" alt="" width="34" height="34">
+          <span class="brand-name">TRAIN<span class="lime-text">LYZE</span></span>
+        </div>
+        <h3 class="modal-title" id="auth-modal-title">Welcome to Trainlyze</h3>
+        <p class="modal-desc">Access your training command center and progress logs.</p>
+      </div>
+
+      <!-- Tabs for Login / Register -->
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="tab-btn active" id="tab-login" role="tab" aria-selected="true" aria-controls="panel-login">Log In</button>
+        <button type="button" class="tab-btn" id="tab-signup" role="tab" aria-selected="false" aria-controls="panel-signup">Create Account</button>
+      </div>
+
+      <!-- Login Form Panel -->
+      <div class="tab-panel active" id="panel-login" role="tabpanel" aria-labelledby="tab-login">
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="login-email" class="form-label">Email Address</label>
+            <div class="input-icon-wrap">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="login-email" class="form-input" placeholder="athlete@trainlyze.com" required>
+            </div>
+            <div class="field-error" id="login-email-error"></div>
+          </div>
+
+          <div class="form-group">
+            <div class="label-with-link">
+              <label for="login-password" class="form-label">Password</label>
+              <a href="#" class="forgot-link" id="forgot-pass-link">Forgot password?</a>
+            </div>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-lock input-icon"></i>
+              <input type="password" id="login-password" class="form-input" placeholder="••••••••" required>
+              <button type="button" class="toggle-password-btn" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <div class="field-error" id="login-password-error"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Log In to Dashboard</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+
+        <div class="modal-divider"><span>OR DEMO INSTANT ACCESS</span></div>
+
+        <button type="button" class="btn btn-secondary btn-full" id="demo-login-btn">
+          <i class="fa-solid fa-bolt text-lime"></i>
+          <span>Explore Demo Athlete Account</span>
+        </button>
+      </div>
+
+      <!-- Sign Up Form Panel -->
+      <div class="tab-panel" id="panel-signup" role="tabpanel" aria-labelledby="tab-signup">
+        <form id="signup-form" novalidate>
+          <div class="form-group">
+            <label for="signup-name" class="form-label">Full Name</label>
+            <div class="input-icon-wrap">
+              <i class="fa-regular fa-user input-icon"></i>
+              <input type="text" id="signup-name" class="form-input" placeholder="Alex Rivera" required>
+            </div>
+            <div class="field-error" id="signup-name-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email" class="form-label">Email Address</label>
+            <div class="input-icon-wrap">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="signup-email" class="form-input" placeholder="alex@example.com" required>
+            </div>
+            <div class="field-error" id="signup-email-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-password" class="form-label">Create Password</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-lock input-icon"></i>
+              <input type="password" id="signup-password" class="form-input" placeholder="At least 8 characters" required minlength="8">
+              <button type="button" class="toggle-password-btn" aria-label="Show password"><i class="fa-regular fa-eye"></i></button>
+            </div>
+            <div class="field-error" id="signup-password-error"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Create Free Account</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 2. Back to Top Floating Button -->
+  <button type="button" class="back-to-top-btn" id="back-to-top" aria-label="Back to top of page">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- JavaScript Application Bundle -->
+  <script src="js/script.js"></script>
+</body>
+</html>

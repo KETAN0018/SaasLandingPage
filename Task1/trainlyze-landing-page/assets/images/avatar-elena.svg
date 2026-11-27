@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgE" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="skinE" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D3BA"/>
+      <stop offset="100%" stop-color="#DFAC89"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bgE)" stroke="#38BDF8" stroke-width="3"/>
+  <!-- Torso & Athletic Top -->
+  <path d="M24 110 C24 88 40 76 60 76 C80 76 96 88 96 110 Z" fill="#0EA5E9"/>
+  <path d="M44 76 Q60 88 76 76 V110 H44 Z" fill="#0284C7"/>
+  <!-- Head & Neck -->
+  <rect x="53" y="66" width="14" height="15" fill="#DFAC89"/>
+  <ellipse cx="60" cy="50" rx="20" ry="24" fill="url(#skinE)"/>
+  <!-- Athletic Ponytail & Hair -->
+  <path d="M38 50 C36 28 50 24 60 24 C72 24 84 28 82 50 C76 34 68 30 60 30 C50 30 44 34 38 50 Z" fill="#451A03"/>
+  <!-- Ponytail loop on side -->
+  <path d="M78 40 C92 38 98 52 92 68 C88 64 82 56 78 40 Z" fill="#451A03"/>
+  <!-- Eyes & smile -->
+  <circle cx="51" cy="48" r="2.5" fill="#1C1917"/>
+  <circle cx="69" cy="48" r="2.5" fill="#1C1917"/>
+  <path d="M54 58 Q60 63 66 58" stroke="#78350F" stroke-width="2" stroke-linecap="round"/>
+  <!-- Verified Badge -->
+  <circle cx="94" cy="94" r="14" fill="#B6F23A"/>
+  <path d="M90 94 L93 97 L99 91" stroke="#0B0F14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
